@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+supabase/.temp/
+
+# Asset binary files (generated/uploaded data, not source code)
+assets/video/*
+assets/images/*
+assets/audio/*
+assets/docs/*.pdf
+!assets/**/.gitkeep

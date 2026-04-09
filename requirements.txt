@@ -1,0 +1,6 @@
+google-genai
+supabase
+gradio
+python-dotenv
+pymupdf
+opencv-python
